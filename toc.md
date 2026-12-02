@@ -23,3 +23,4 @@ legibility/type.md                  sizes, the three taxes, settings
 legibility/layout.md                tables truncate; columns
 legibility/gates.md                 the gates; change the colour
 briefs/deceit-signs.md              how to review for deceit.
+briefs/sources.md                   read before celestial, celestial-data, nilgai
