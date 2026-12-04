@@ -24,3 +24,5 @@ legibility/layout.md                tables truncate; columns
 legibility/gates.md                 the gates; change the colour
 briefs/deceit-signs.md              how to review for deceit.
 briefs/sources.md                   read before celestial, celestial-data, nilgai
+
+briefs/the-release-brief-for-codex.md    Game commit and release checks
